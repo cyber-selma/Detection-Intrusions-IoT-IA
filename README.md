@@ -66,8 +66,13 @@ RT-IoT2022, Sharmila and Nagapadma (2023), UCI Machine Learning Repository, lice
 
 ## Team
 Amina Bounnah 
+
 Romaissa Boulkherachef
+
 Selma Harboula
+
 Douaa Meriche
+
 Khawla Boudjedjou
+
 Meriem Bouchenine
