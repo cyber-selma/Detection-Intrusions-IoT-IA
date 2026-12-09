@@ -1,0 +1,1 @@
+{"Model": "Random Forest", "Task": "binary", "Train size": 94337, "Accuracy": 0.9985584057663769, "Precision (macro)": 0.9967904957729106, "Recall (macro)": 0.9953235976038355, "F1 (macro)": 0.9960556486786263, "F1 (weighted)": 0.9985573400264129, "Train time (s)": 5.45, "Predict time (s)": 0.12}

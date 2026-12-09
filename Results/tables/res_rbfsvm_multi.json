@@ -1,0 +1,1 @@
+{"Model": "SVM (RBF, 15k subsample)", "Task": "multi", "Train size": 15039, "Accuracy": 0.9845664617341531, "Precision (macro)": 0.7967498208484617, "Recall (macro)": 0.9434661603198031, "F1 (macro)": 0.8358008576786732, "F1 (weighted)": 0.9851587846012927, "Train time (s)": 2.27, "Predict time (s)": 9.8}

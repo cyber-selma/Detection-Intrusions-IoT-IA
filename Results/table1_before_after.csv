@@ -1,0 +1,14 @@
+Characteristic,Before cleaning,After cleaning,Action
+Records (rows),"123,117","117,922",5195 duplicate rows removed
+Columns,85,71,Features + 2 label columns after cleaning
+Input features,84,69,Index/constant/redundant dropped; proto & service one-hot encoded
+Numeric columns,82,69,All features are numeric after encoding
+Text columns,3,2,Only the 2 label columns stay as text (encoded at training time)
+Row-index column (Unnamed: 0),Yes,No,Removed (data leakage risk)
+Constant columns,1,0,Columns with a single value dropped
+Redundant features (|corr| > 0.95),24,1,Highly correlated features dropped
+Missing values,0,0,None found
+Infinite values,0,0,None found
+Duplicates (raw file),0,0,Index column hides the real duplicates
+Duplicates (ignoring the index),5195,0,Real duplicates removed
+Classes (Attack_type),12,12,Same classes kept

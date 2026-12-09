@@ -1,0 +1,14 @@
+# Data: too large for GitHub (download from UCI, see README)
+Dataset/*.csv
+Dataset/*.pkl.gz
+Dataset/Split/
+Dataset/split/
+
+# Trained models and scalers (re-created by the scripts)
+*.joblib
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.ipynb_checkpoints/

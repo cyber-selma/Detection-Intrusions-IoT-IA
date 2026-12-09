@@ -1,0 +1,15 @@
+Characteristic,Before cleaning,After cleaning,Action
+Records (rows),"123,117","117,922",5195 duplicate rows removed
+Columns,85,71,Features + 2 label columns after cleaning
+Input features,84,69,Index/constant/redundant dropped; proto & service one-hot encoded
+Numeric columns,82,71,All columns are numeric after encoding
+Text columns,3,0,"proto, service, Attack_type encoded"
+Row-index column (Unnamed: 0),Yes,No,Removed (data leakage risk)
+Constant columns,1,0,bwd_URG_flag_count
+Redundant features (|corr| > 0.95),24,1,24 dropped
+Missing values,0,0,None found
+Infinite values,0,0,None found
+Duplicates (raw file),0,0,Index column hides the real duplicates
+Duplicates (ignoring the index),5195,0,Real duplicates removed
+Classes (Attack_type),12,12,Same 12 classes kept
+Memory (MB),99.2,32.8,float32 + fewer columns

@@ -1,0 +1,3 @@
+Label_Binary,Train,Test,Train %,Test %
+Attack,84725,21182,89.81,89.81
+Normal,9612,2403,10.19,10.19

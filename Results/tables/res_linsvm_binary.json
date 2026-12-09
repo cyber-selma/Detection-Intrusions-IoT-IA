@@ -1,0 +1,1 @@
+{"Model": "Linear SVM (SGD, hinge)", "Task": "binary", "Train size": 94337, "Accuracy": 0.9731185075259698, "Precision (macro)": 0.8979034000791001, "Recall (macro)": 0.9793159461037848, "F1 (macro)": 0.933470970937123, "F1 (weighted)": 0.974364093889941, "Train time (s)": 0.91, "Predict time (s)": 0.01}

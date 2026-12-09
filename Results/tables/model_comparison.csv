@@ -1,0 +1,9 @@
+Model,Task,Train size,Accuracy,Precision (macro),Recall (macro),F1 (macro),F1 (weighted),Train time (s),Predict time (s)
+Random Forest,binary,94337,0.9986,0.9968,0.9953,0.9961,0.9986,5.45,0.12
+Decision Tree,binary,94337,0.9984,0.996,0.9952,0.9956,0.9984,3.66,0.03
+"SVM (RBF, 15k subsample)",binary,15039,0.9739,0.9029,0.9742,0.9346,0.975,1.2,3.72
+"Linear SVM (SGD, hinge)",binary,94337,0.9731,0.8979,0.9793,0.9335,0.9744,0.91,0.01
+Random Forest,multi,94337,0.9987,0.9869,0.9926,0.9893,0.9987,4.55,0.17
+Decision Tree,multi,94337,0.9978,0.9662,0.9927,0.9772,0.9978,2.06,0.02
+"SVM (RBF, 15k subsample)",multi,15039,0.9846,0.7967,0.9435,0.8358,0.9852,2.27,9.8
+"Linear SVM (SGD, hinge)",multi,94337,0.9797,0.7538,0.9036,0.7736,0.9835,6.69,0.02

@@ -1,0 +1,19 @@
+== Random Forest ==
+  Très bien détectées (F1>=98%) : DDOS_Slowloris, Thing_Speak, ARP_poisioning, NMAP_UDP_SCAN, NMAP_XMAS_TREE_SCAN, MQTT_Publish, NMAP_TCP_scan, NMAP_OS_DETECTION, NMAP_FIN_SCAN, DOS_SYN_Hping
+  Faibles (F1<90%) : -
+  Principales confusions : Thing_Speak -> ARP_poisioning (11); ARP_poisioning -> Thing_Speak (7); NMAP_UDP_SCAN -> Thing_Speak (3)
+
+== Decision Tree ==
+  Très bien détectées (F1>=98%) : Thing_Speak, ARP_poisioning, NMAP_UDP_SCAN, DDOS_Slowloris, NMAP_XMAS_TREE_SCAN, MQTT_Publish, NMAP_TCP_scan, NMAP_OS_DETECTION, NMAP_FIN_SCAN, DOS_SYN_Hping
+  Faibles (F1<90%) : Metasploit_Brute_Force_SSH (P=70%, R=100%, n=7)
+  Principales confusions : ARP_poisioning -> Thing_Speak (19); Thing_Speak -> ARP_poisioning (18); NMAP_UDP_SCAN -> Thing_Speak (4)
+
+== SVM (RBF) ==
+  Très bien détectées (F1>=98%) : NMAP_XMAS_TREE_SCAN, MQTT_Publish, NMAP_OS_DETECTION, DOS_SYN_Hping
+  Faibles (F1<90%) : NMAP_FIN_SCAN (P=22%, R=100%, n=6), Wipro_bulb (P=42%, R=61%, n=44), Metasploit_Brute_Force_SSH (P=41%, R=100%, n=7), DDOS_Slowloris (P=73%, R=100%, n=107)
+  Principales confusions : Thing_Speak -> ARP_poisioning (123); ARP_poisioning -> Thing_Speak (94); NMAP_UDP_SCAN -> DDOS_Slowloris (35)
+
+== SVM linéaire ==
+  Très bien détectées (F1>=98%) : NMAP_TCP_scan, NMAP_XMAS_TREE_SCAN, MQTT_Publish, DOS_SYN_Hping, NMAP_OS_DETECTION
+  Faibles (F1<90%) : Metasploit_Brute_Force_SSH (P=5%, R=100%, n=7), NMAP_FIN_SCAN (P=18%, R=33%, n=6), Wipro_bulb (P=28%, R=93%, n=44), DDOS_Slowloris (P=67%, R=95%, n=107), ARP_poisioning (P=93%, R=83%, n=1525)
+  Principales confusions : ARP_poisioning -> Metasploit_Brute_Force_SSH (111); Thing_Speak -> ARP_poisioning (90); ARP_poisioning -> Thing_Speak (63)

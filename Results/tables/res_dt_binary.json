@@ -1,0 +1,1 @@
+{"Model": "Decision Tree", "Task": "binary", "Train size": 94337, "Accuracy": 0.9983888064447742, "Precision (macro)": 0.9959612467150655, "Recall (macro)": 0.9952291778134474, "F1 (macro)": 0.9955948636236663, "F1 (weighted)": 0.9983882114508283, "Train time (s)": 3.66, "Predict time (s)": 0.03}

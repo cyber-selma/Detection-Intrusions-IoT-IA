@@ -1,0 +1,9 @@
+Metric,Before cleaning,After cleaning,Difference
+Rows,123117,117922,-5195
+Columns,84,85,1
+Missing values,0,0,0
+Infinite values,0,0,0
+Duplicate rows,5195,0,-5195
+Number of classes,12,12,0
+Normal records,12507,12015,-492
+Attack records,110610,105907,-4703

@@ -1,0 +1,5 @@
+Model,Rang,Accuracy,Precision (macro),Recall (macro),F1 (macro),F1 (weighted),Train time (s),Predict time (s),Train size
+Random Forest,1,0.9987,0.9869,0.9926,0.9893,0.9987,4.55,0.17,94337
+Decision Tree,2,0.9978,0.9662,0.9927,0.9772,0.9978,2.06,0.02,94337
+SVM RBF,3,0.9846,0.7967,0.9435,0.8358,0.9852,2.27,9.8,15039
+Linear SVM,4,0.9797,0.7538,0.9036,0.7736,0.9835,6.69,0.02,94337
