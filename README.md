@@ -65,4 +65,9 @@ Then run the scripts in this order, from the project root:
 RT-IoT2022, Sharmila and Nagapadma (2023), UCI Machine Learning Repository, licence CC BY 4.0. Check the exact citation on the dataset page.
 
 ## Team
-Add the team members' names here.
+Amina Bounnah 
+Romaissa Boulkherachef
+Selma Harboula
+Douaa Meriche
+Khawla Boudjedjou
+Meriem Bouchenine
