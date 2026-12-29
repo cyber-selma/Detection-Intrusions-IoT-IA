@@ -1,93 +1,96 @@
-# AI for Intrusion Detection in IoT Networks
+﻿# Détection des intrusions dans les réseaux IoT par intelligence artificielle
 
-A machine learning project focused on detecting attacks in IoT network traffic using the **RT-IoT2022** dataset.
+Ce projet porte sur la détection des attaques dans le trafic réseau des objets connectés (IoT) à l'aide de techniques d'apprentissage automatique (Machine Learning), en s'appuyant sur le jeu de données **RT-IoT2022**.
 
-The project covers two classification tasks:
+Deux tâches de classification sont étudiées :
 
-- **Binary classification:** Normal vs Attack.
-- **Multi-class classification:** Identification of 12 traffic classes.
+- **Classification binaire :** distinction entre le trafic normal et le trafic malveillant.
+- **Classification multiclasse :** identification de 12 catégories de trafic réseau.
 
-## Dataset
+## Jeu de données
 
-The project uses [RT-IoT2022](https://archive.ics.uci.edu/dataset/942/rt-iot2022), available from the UCI Machine Learning Repository.
+Le projet utilise le jeu de données [RT-IoT2022](https://archive.ics.uci.edu/dataset/942/rt-iot2022), disponible sur le dépôt UCI Machine Learning Repository.
 
-The dataset is not included in this repository because of its size.
+En raison de sa taille, le jeu de données n'est pas inclus dans ce dépôt.
 
-Download the CSV file and place it inside the `Dataset/` folder as:
+Téléchargez le fichier CSV et placez-le dans le dossier `Dataset/` sous le nom suivant :
 
 `rt-iot2022.csv`
 
-**Dataset overview:**
-- Original records: 123,117
-- Classes: 12 (3 normal device types and 9 attack types)
-- Records after cleaning: 117,922
-- Duplicates removed: 5,195
-- Features: 68
-- Training records: 94,337
-- Test records: 23,585
-- Train/test split: 80/20
+**Caractéristiques du jeu de données :**
 
-## Project Pipeline
+- Nombre initial d'enregistrements : 123 117
+- Nombre de classes : 12 (3 types de dispositifs au trafic normal et 9 types d'attaques)
+- Enregistrements après nettoyage : 117 922
+- Doublons supprimés : 5 195
+- Nombre de caractéristiques : 68
+- Données d'entraînement : 94 337
+- Données de test : 23 585
+- Répartition entraînement/test : 80 % / 20 %
 
-The project includes the following stages:
+## Étapes du projet
 
-1. **Dataset presentation:** Explore class distribution, data types, missing values and duplicates.
-2. **Preprocessing:** Remove unnecessary, constant and redundant features, and encode categorical variables.
-3. **Data splitting:** Divide the dataset into training and testing sets.
-4. **Feature scaling:** Apply StandardScaler using the training data.
-5. **Model training:** Train and compare four machine learning models.
-6. **Model evaluation:** Analyze confusion matrices, precision, recall, F1-score and error rates.
-7. **Model comparison:** Compare model performance using macro F1-score.
-8. **Augmentation and cross-validation:** Additional experiments using the augmentation and cross-validation script.
+Le projet est organisé autour des étapes suivantes :
 
-## Machine Learning Models
+1. **Présentation du jeu de données :** analyse de la distribution des classes, des types de données, des valeurs manquantes et des doublons.
+2. **Prétraitement des données :** suppression des caractéristiques inutiles, constantes ou redondantes, et encodage des variables catégorielles.
+3. **Division des données :** séparation du jeu de données en ensembles d'entraînement et de test.
+4. **Normalisation des caractéristiques :** application de StandardScaler à partir des données d'entraînement.
+5. **Entraînement des modèles :** entraînement et comparaison de quatre algorithmes de Machine Learning.
+6. **Évaluation des modèles :** analyse des matrices de confusion, de la précision, du rappel, du F1-score et des taux d'erreur.
+7. **Comparaison des modèles :** comparaison des performances à l'aide du macro F1-score.
+8. **Augmentation des données et validation croisée :** réalisation d'expérimentations complémentaires à l'aide du script dédié.
 
-Four models are used:
+## Modèles d'apprentissage automatique
 
-- Decision Tree
-- Random Forest
+Quatre modèles sont utilisés dans ce projet :
+
+- Decision Tree (arbre de décision)
+- Random Forest (forêt aléatoire)
 - Linear SVM (SGD)
-- RBF SVM (trained on a stratified sample of 15,000 records)
+- RBF SVM (entraîné sur un échantillon stratifié de 15 000 enregistrements)
 
-## Results
+## Résultats obtenus
 
-Random Forest achieved the best overall performance in both classification tasks.
+Le modèle **Random Forest** présente les meilleures performances globales pour les deux tâches de classification.
 
-| Task | Model | Accuracy | Macro F1 |
+| Tâche | Modèle | Accuracy | Macro F1 |
 |---|---|---:|---:|
-| Binary | Random Forest | 99.86% | 99.61% |
-| Binary | Decision Tree | 99.84% | 99.56% |
-| Binary | RBF SVM | 97.39% | 93.46% |
-| Binary | Linear SVM | 97.31% | 93.35% |
-| Multi-class | Random Forest | 99.87% | 98.93% |
-| Multi-class | Decision Tree | 99.78% | 97.72% |
-| Multi-class | RBF SVM | 98.46% | 83.58% |
-| Multi-class | Linear SVM | 97.97% | 77.36% |
+| Binaire | Random Forest | 99,86 % | 99,61 % |
+| Binaire | Decision Tree | 99,84 % | 99,56 % |
+| Binaire | RBF SVM | 97,39 % | 93,46 % |
+| Binaire | Linear SVM | 97,31 % | 93,35 % |
+| Multiclasse | Random Forest | 99,87 % | 98,93 % |
+| Multiclasse | Decision Tree | 99,78 % | 97,72 % |
+| Multiclasse | RBF SVM | 98,46 % | 83,58 % |
+| Multiclasse | Linear SVM | 97,97 % | 77,36 % |
 
-For binary classification, Random Forest achieved:
+Pour la classification binaire, le modèle Random Forest obtient également :
 
-- False alarm rate: 0.87%
-- Missed attack rate: 0.06%
+- Taux de fausses alertes : 0,87 %
+- Taux d'attaques manquées : 0,06 %
 
-### Final Model Comparison
+### Comparaison finale des modèles
 
-![Final comparison](Results/comparison/final_comparison_table.png)
+![Tableau comparatif final](Results/comparison/final_comparison_table.png)
 
-## Limitations
+## Limites du projet
 
-- Two classes contain very few test samples (6 and 7), making their individual scores less reliable.
-- The main results are based on a single train/test split.
-- RBF SVM was trained on a smaller sample, which should be considered when comparing its results with the other models.
+Quelques limites doivent être prises en compte dans l'interprétation des résultats :
 
-## How to Run
+- Deux classes contiennent très peu d'échantillons dans l'ensemble de test (6 et 7), ce qui rend leurs scores individuels moins fiables.
+- Les résultats principaux reposent sur une seule séparation entre les données d'entraînement et de test.
+- Le modèle RBF SVM a été entraîné sur un échantillon plus réduit. Ce point doit être pris en compte lors de la comparaison avec les autres modèles.
 
-Install the required dependencies:
+## Installation et exécution
+
+Installez les dépendances nécessaires à l'aide de la commande suivante :
 
 ```bash
 pip install -r requirements.txt
 ```
 
-Run the main scripts from the project root in the following order:
+Depuis le répertoire principal du projet, exécutez les scripts dans l'ordre suivant :
 
 ```bash
 python Notebooks/01_Dataset_Presentation.py
@@ -99,16 +102,16 @@ python Models/06_model_evaluation.py
 python Models/07_model_comparison.py
 ```
 
-The additional augmentation and cross-validation experiments are available in:
+Les expérimentations complémentaires portant sur l'augmentation des données et la validation croisée sont disponibles dans le script suivant :
 
 ```bash
 python Notebooks/08_augmentation_cv.py
 ```
 
-## Project Structure
+## Structure du projet
 
 ```text
-AI_IoT_Intrusion_Detection/
+Detection-Intrusions-IoT-IA/
 │
 ├── Dataset/
 │
@@ -118,7 +121,7 @@ AI_IoT_Intrusion_Detection/
 │   ├── 05_model_training.py
 │   ├── 06_model_evaluation.py
 │   ├── 07_model_comparison.py
-│   └── Trained models (.joblib)
+│   └── Modèles entraînés (.joblib)
 │
 ├── Notebooks/
 │   ├── 01_Dataset_Presentation.py
@@ -141,13 +144,13 @@ AI_IoT_Intrusion_Detection/
 └── Presentation.pdf
 ```
 
-## References
+## Références
 
-Sharmila and Nagapadma (2023). RT-IoT2022.
+Sharmila et Nagapadma (2023). RT-IoT2022.
 
 [UCI Machine Learning Repository – RT-IoT2022](https://archive.ics.uci.edu/dataset/942/rt-iot2022)
 
-## Team
+## Équipe du projet
 
 - Amina Bounnah
 - Romaissa Boulkherachef
