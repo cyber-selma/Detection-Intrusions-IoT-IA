@@ -1,5 +1,6 @@
 ﻿# Détection des intrusions dans les réseaux IoT par intelligence artificielle
 
+
 Ce projet porte sur la détection des attaques dans le trafic réseau des objets connectés (IoT) à l'aide de techniques d'apprentissage automatique (Machine Learning), en s'appuyant sur le jeu de données **RT-IoT2022**.
 
 Deux tâches de classification sont étudiées :
