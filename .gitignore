@@ -13,3 +13,14 @@ __pycache__/
 venv/
 .ipynb_checkpoints/
 *.zip
+
+# Python virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
